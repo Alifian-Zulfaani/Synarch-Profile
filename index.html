@@ -61,9 +61,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      rel="stylesheet"
+      rel="preload"
+      as="style"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      />
+    </noscript>
     <link
       rel="preload"
       as="image"
@@ -72,19 +80,6 @@
     />
 
     <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="assets/css/lineicons.css" />
-    <link
-      rel="preload"
-      href="https://unpkg.com/aos@2.3.1/dist/aos.css"
-      as="style"
-      onload="this.onload=null;this.rel='stylesheet'"
-    />
-    <noscript>
-      <link
-        href="https://unpkg.com/aos@2.3.1/dist/aos.css"
-        rel="stylesheet"
-      />
-    </noscript>
     <link rel="stylesheet" href="style.css" />
 
     <script type="application/ld+json">
@@ -121,10 +116,7 @@
           title="Beranda PT Synarch Sistem Teknologi"
         >
           <picture>
-            <source
-              srcset="assets/images/white-logo.webp"
-              type="image/webp"
-            />
+            <source srcset="assets/images/white-logo.webp" type="image/webp" />
             <img
               src="assets/images/white-logo.png"
               alt="Logo PT Synarch Sistem Teknologi"
@@ -144,7 +136,7 @@
           aria-expanded="false"
           aria-label="Buka menu navigasi"
         >
-          <span class="toggler-icon"><i class="lni lni-menu" aria-hidden="true"></i></span>
+          <svg class="icon-svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
 
         <div class="collapse navbar-collapse" id="navbarNav">
@@ -170,7 +162,7 @@
                 rel="noopener noreferrer"
                 class="btn-nav-cta d-inline-block"
               >
-                Hubungi Kami <i class="lni lni-phone" aria-hidden="true"></i>
+                Hubungi Kami <svg class="icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               </a>
             </li>
           </ul>
@@ -182,22 +174,19 @@
           rel="noopener noreferrer"
           class="btn-nav-cta d-none d-lg-inline-block"
         >
-          Hubungi Kami <i class="lni lni-phone" aria-hidden="true"></i>
+          Hubungi Kami <svg class="icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         </a>
       </div>
     </nav>
 
     <main class="container-sm" style="max-width: 1140px">
-      <section class="hero-section container d-flex align-items-start full-height-hero">
+      <section class="hero-section d-flex align-items-start full-height-hero">
         <div class="w-100">
-          <div
-            class="text-center mb-0"
-            style="max-width: 800px; margin: 0 auto"
-          >
-            <h1 class="display-5 fw-bold mb-3" style="font-size: 42px">
+          <div class="text-center mb-0" style="max-width: 800px; margin: 0 auto">
+            <h1 class="fw-bold mb-3 page-hero-title">
               Transformasi Digital<br />untuk Bisnis Masa Depan.
             </h1>
-            <p class="text-muted mb-4" style="font-size: 15px">
+            <p class="text-muted mb-4 page-hero-subtitle">
               Kami merancang sistem teknologi yang mempercepat pertumbuhan dan
               efisiensi perusahaan Anda.
             </p>
@@ -223,14 +212,14 @@
                     rel="noopener noreferrer"
                     class="btn-hero-primary"
                   >
-                    Konsultasi Gratis <i class="lni lni-phone" aria-hidden="true"></i>
+                    Konsultasi Gratis <svg class="icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                   </a>
                   <a href="products.html" class="btn-hero-outline">
                     Lihat Produk ↗
                   </a>
                 </div>
               </div>
-              <div class="col-lg-6 text-center mt-3 mt-lg-0">
+              <div class="col-lg-6 text-center mt-2 mt-lg-0">
                 <picture>
                   <source
                     srcset="assets/images/header/hero-image.webp"
@@ -252,128 +241,117 @@
         </div>
       </section>
 
-      <section
-        class="section-padding bg-light"
-        data-aos="fade-up"
-        data-aos-duration="700"
-      >
-        <div class="container">
-          <div class="row align-items-start">
-            <div class="col-lg-6 mb-4 mb-lg-0">
-              <picture>
-                <source
-                  srcset="assets/images/about/about-image.webp"
-                  type="image/webp"
-                />
-                <img
-                  src="assets/images/about/about-image.jpg"
-                  alt="Tim developer PT Synarch Sistem Teknologi berkolaborasi dalam pengembangan sistem digital"
-                  width="900"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                  class="img-fluid rounded-4 shadow"
-                />
-              </picture>
-            </div>
-            <div class="col-lg-6 ps-lg-5">
-              <span
-                class="badge bg-primary-light border px-3 py-2 mb-2 rounded-pill"
-                style="color: #1e2fa1"
-                >Tentang Kami</span
-              >
-              <h2 class="mb-3">
-                Lebih Dari Sekadar Software House, Kami Adalah Arsitek Digital
-                Anda.
-              </h2>
-              <p class="mb-3">
-                PT Synarch Sistem Teknologi hadir untuk menjembatani kesenjangan
-                antara masalah bisnis yang kompleks dengan solusi teknologi yang
-                sederhana namun powerful. Kami percaya bahwa setiap baris kode
-                harus memiliki tujuan bisnis yang jelas.
-              </p>
-              <p>
-                Dengan pendekatan yang berpusat pada pengguna dan keahlian
-                teknis mendalam, transformasi digital bukan lagi tantangan untuk
-                bertahan hidup, melainkan momentum untuk memimpin pasar.
-              </p>
-            </div>
+      <section class="section-padding bg-light rounded-4 px-3 px-md-4 reveal">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <picture>
+              <source
+                srcset="assets/images/about/about-image.webp"
+                type="image/webp"
+              />
+              <img
+                src="assets/images/about/about-image.jpg"
+                alt="Tim developer PT Synarch Sistem Teknologi berkolaborasi dalam pengembangan sistem digital"
+                width="900"
+                height="600"
+                loading="lazy"
+                decoding="async"
+                class="img-fluid rounded-4 shadow"
+              />
+            </picture>
           </div>
-        </div>
-      </section>
-
-      <section
-        class="section-padding"
-        data-aos="fade-up"
-        data-aos-duration="700"
-      >
-        <div class="container">
-          <div class="section-title">
-            <h2>Keahlian Kami untuk Solusi Anda</h2>
-            <p>
-              Layanan komprehensif dari perencanaan hingga implementasi,
-              dirancang khusus untuk kebutuhan bisnis Anda.
+          <div class="col-lg-6 ps-lg-5">
+            <span
+              class="badge bg-primary-light border px-3 py-2 mb-2 rounded-pill"
+              style="color: #1e2fa1"
+              >Tentang Kami</span
+            >
+            <h2 class="mb-3">
+              Lebih Dari Sekadar Software House, Kami Adalah Arsitek Digital
+              Anda.
+            </h2>
+            <p class="mb-3">
+              PT Synarch Sistem Teknologi hadir untuk menjembatani kesenjangan
+              antara masalah bisnis yang kompleks dengan solusi teknologi yang
+              sederhana namun powerful. Kami percaya bahwa setiap baris kode
+              harus memiliki tujuan bisnis yang jelas.
+            </p>
+            <p class="mb-0">
+              Dengan pendekatan yang berpusat pada pengguna dan keahlian teknis
+              mendalam, transformasi digital bukan lagi tantangan untuk bertahan
+              hidup, melainkan momentum untuk memimpin pasar.
             </p>
           </div>
-          <div class="row">
-            <div class="col-lg-4 col-md-6 mb-4">
-              <div class="custom-card">
-                <div class="icon-box"><i class="lni lni-world" aria-hidden="true"></i></div>
-                <h3 class="h4">Web Development</h3>
-                <p class="small mb-3">
-                  Membangun aplikasi web yang tidak hanya responsif, tetapi juga
-                  memiliki performa tinggi dan keamanan standar industri untuk
-                  menunjang operasional harian.
-                </p>
-                <ul class="list-unstyled small text-muted">
-                  <li class="mb-1">🔹 Custom ERP &amp; CRM System</li>
-                  <li class="mb-1">🔹 E-Commerce High-Traffic</li>
-                  <li>🔹 Real-time Dashboard Monitoring</li>
-                </ul>
+        </div>
+      </section>
+
+      <section class="section-padding reveal">
+        <div class="section-title">
+          <h2>Keahlian Kami untuk Solusi Anda</h2>
+          <p>
+            Layanan komprehensif dari perencanaan hingga implementasi, dirancang
+            khusus untuk kebutuhan bisnis Anda.
+          </p>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="custom-card">
+              <div class="icon-box">
+                <svg class="icon-svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
               </div>
+              <h3 class="h4">Web Development</h3>
+              <p class="small mb-3">
+                Membangun aplikasi web yang tidak hanya responsif, tetapi juga
+                memiliki performa tinggi dan keamanan standar industri untuk
+                menunjang operasional harian.
+              </p>
+              <ul class="list-unstyled small text-muted mb-0">
+                <li class="mb-1">🔹 Custom ERP &amp; CRM System</li>
+                <li class="mb-1">🔹 E-Commerce High-Traffic</li>
+                <li>🔹 Real-time Dashboard Monitoring</li>
+              </ul>
             </div>
-            <div class="col-lg-4 col-md-6 mb-4">
-              <div class="custom-card">
-                <div class="icon-box"><i class="lni lni-mobile" aria-hidden="true"></i></div>
-                <h3 class="h4">Mobile Development</h3>
-                <p class="small mb-3">
-                  Hadirkan bisnis Anda dalam genggaman pelanggan. Kami
-                  menciptakan pengalaman pengguna (UX) yang mulus di platform
-                  Android dan iOS.
-                </p>
-                <ul class="list-unstyled small text-muted">
-                  <li class="mb-1">🔹 Consumer Apps (B2C)</li>
-                  <li class="mb-1">🔹 Workforce Management (B2B)</li>
-                  <li>🔹 Integrasi API &amp; Payment Gateway</li>
-                </ul>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="custom-card">
+              <div class="icon-box">
+                <svg class="icon-svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
               </div>
+              <h3 class="h4">Mobile Development</h3>
+              <p class="small mb-3">
+                Hadirkan bisnis Anda dalam genggaman pelanggan. Kami menciptakan
+                pengalaman pengguna (UX) yang mulus di platform Android dan iOS.
+              </p>
+              <ul class="list-unstyled small text-muted mb-0">
+                <li class="mb-1">🔹 Consumer Apps (B2C)</li>
+                <li class="mb-1">🔹 Workforce Management (B2B)</li>
+                <li>🔹 Integrasi API &amp; Payment Gateway</li>
+              </ul>
             </div>
-            <div class="col-lg-4 col-md-6 mb-4">
-              <div class="custom-card">
-                <div class="icon-box"><i class="lni lni-consulting" aria-hidden="true"></i></div>
-                <h3 class="h4">IT Consultant</h3>
-                <p class="small mb-3">
-                  Bingung mulai dari mana? Tim ahli kami siap membedah proses
-                  bisnis Anda dan merumuskan roadmap teknologi yang paling
-                  efisien dan hemat biaya.
-                </p>
-                <ul class="list-unstyled small text-muted">
-                  <li class="mb-1">🔹 Audit Sistem &amp; Keamanan</li>
-                  <li class="mb-1">🔹 Digital Transformation Roadmap</li>
-                  <li>🔹 System Architecture Design</li>
-                </ul>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="custom-card">
+              <div class="icon-box">
+                <svg class="icon-svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
               </div>
+              <h3 class="h4">IT Consultant</h3>
+              <p class="small mb-3">
+                Bingung mulai dari mana? Tim ahli kami siap membedah proses
+                bisnis Anda dan merumuskan roadmap teknologi yang paling efisien
+                dan hemat biaya.
+              </p>
+              <ul class="list-unstyled small text-muted mb-0">
+                <li class="mb-1">🔹 Audit Sistem &amp; Keamanan</li>
+                <li class="mb-1">🔹 Digital Transformation Roadmap</li>
+                <li>🔹 System Architecture Design</li>
+              </ul>
             </div>
           </div>
         </div>
       </section>
 
-      <section
-        class="container mb-5"
-        data-aos="fade-up"
-        data-aos-duration="700"
-      >
-        <div class="hero-card pt-5">
+      <section class="mb-5 reveal">
+        <div class="hero-card pt-4 pt-md-5">
           <div class="row align-items-end">
             <div class="col-lg-6 ps-lg-5 text-start">
               <span
@@ -387,7 +365,7 @@
                 Diskusikan tantangan yang Anda hadapi hari ini. Tim Synarch siap
                 mengubah tantangan tersebut menjadi peluang pertumbuhan baru.
               </p>
-              <div class="d-flex flex-wrap gap-3 mb-5">
+              <div class="d-flex flex-wrap gap-3 mb-4 mb-lg-5">
                 <a href="products.html" class="btn-hero-outline"
                   >Lihat Produk ↗</a
                 >
@@ -396,8 +374,8 @@
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn-hero-primary"
-                  >Hubungi Kami <i class="lni lni-phone" aria-hidden="true"></i
-                ></a>
+                  >Hubungi Kami <svg class="icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </a>
               </div>
             </div>
             <div class="col-lg-6 text-center">
@@ -428,10 +406,7 @@
           <div class="col-lg-4 mb-4">
             <div class="footer-logo mb-3">
               <picture>
-                <source
-                  srcset="assets/images/white-logo.webp"
-                  type="image/webp"
-                />
+                <source srcset="assets/images/white-logo.webp" type="image/webp" />
                 <img
                   src="assets/images/white-logo.png"
                   alt="Logo PT Synarch Sistem Teknologi"
@@ -448,25 +423,25 @@
               digital yang berdampak. Mitra teknologi terpercaya Anda di
               Indonesia.
             </p>
-            <div class="mt-3 fs-5">
+            <div class="mt-3 d-flex align-items-center gap-3">
               <a
                 href="https://www.instagram.com/synarchsistem/"
                 aria-label="Instagram PT Synarch Sistem Teknologi"
                 title="Instagram"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="text-primary me-3"
-                ><i class="lni lni-instagram-original" aria-hidden="true"></i
-              ></a>
+                class="text-primary"
+                ><svg class="icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
               <a
                 href="https://www.linkedin.com/company/synarchsistem/"
                 aria-label="LinkedIn PT Synarch Sistem Teknologi"
                 title="LinkedIn"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="text-primary me-3"
-                ><i class="lni lni-linkedin-original" aria-hidden="true"></i
-              ></a>
+                class="text-primary"
+                ><svg class="icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
               <a
                 href="https://wa.me/628999462641?text=Halo%20kak%2C%20saya%20tertarik%20dan%20ingin%20bertanya-tanya%20mengenai%20jasa%20IT%20di%20PT%20Synarch%20Sistem%20Teknologi"
                 aria-label="WhatsApp PT Synarch Sistem Teknologi"
@@ -474,11 +449,11 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="text-primary"
-                ><i class="lni lni-whatsapp" aria-hidden="true"></i
-              ></a>
+                ><svg class="icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </a>
             </div>
           </div>
-          <div class="col-lg-2 col-6 footer-links">
+          <div class="col-6 col-lg-2 footer-links mb-3 mb-lg-0">
             <h2 class="h5">Solution</h2>
             <ul class="list-unstyled">
               <li class="small">Web Development</li>
@@ -486,13 +461,13 @@
               <li class="small">IT Consultant</li>
             </ul>
           </div>
-          <div class="col-lg-3 col-6 footer-links">
+          <div class="col-6 col-lg-3 footer-links mb-3 mb-lg-0">
             <h2 class="h5">Head Office</h2>
             <p class="small">Jl. Peta Nomor 62, Bandung, Indonesia</p>
           </div>
-          <div class="col-lg-3 footer-links">
+          <div class="col-12 col-lg-3 footer-links">
             <h2 class="h5">Contact Us</h2>
-            <p class="small">
+            <p class="small mb-0">
               <a href="mailto:synarchsystemteknologi@gmail.com">synarchsystemteknologi@gmail.com</a><br />
               <a href="tel:+628999462641">+62 899 9462 641</a>
             </p>
@@ -514,8 +489,6 @@
       </div>
     </footer>
 
-    <script src="assets/js/bootstrap.bundle.min.js" defer></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
     <script src="script.js" defer></script>
   </body>
 </html>
