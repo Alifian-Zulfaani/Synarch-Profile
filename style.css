@@ -1,12 +1,10 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
-
 :root {
-  --font-family: "Inter", sans-serif;
+  --font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --primary: #1e2fa1;
-  --primary-dark: #1b2a90;
+  --primary-dark: #16237a;
   --primary-light: #eef5ff;
-  --secondary: #2d3748;
-  --text-body: #64748b;
+  --secondary: #1e293b;
+  --text-body: #475569;
   --white: #ffffff;
   --light-bg: #f8fbff;
   --border-radius-lg: 20px;
@@ -28,7 +26,7 @@ h4,
 h5,
 h6 {
   font-weight: 700;
-  color: #1a202c;
+  color: #0f172a;
 }
 
 p {
@@ -39,6 +37,78 @@ p {
 a {
   text-decoration: none;
   color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Bootstrap contrast & brand overrides */
+.text-muted {
+  color: #4b5563 !important;
+}
+
+.text-primary {
+  color: var(--primary) !important;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--white);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+  color: var(--white);
+}
+
+.btn-outline-primary {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--white);
+}
+
+.bg-light-bg {
+  background-color: var(--light-bg);
+}
+
+/* Responsive image aspect safety */
+.img-fluid {
+  height: auto;
+}
+
+.brand-logo-nav {
+  width: 135px;
+  height: 35px;
+}
+
+.brand-logo-footer {
+  width: 193px;
+  height: 50px;
+}
+
+.hero-illustration {
+  max-height: 350px;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+}
+
+.cta-illustration {
+  width: 100%;
+  max-width: 330px;
+  height: auto;
 }
 
 /* === Navbar === */
@@ -68,6 +138,7 @@ a {
   color: var(--primary);
   padding: 8px 24px;
   border-radius: 50px;
+  font-weight: 600;
   transition: all 0.3s;
 }
 
@@ -83,50 +154,55 @@ a {
 
 .hero-card {
   background: #1e2fa1;
-  background: linear-gradient(135deg, #1e2fa1 0%, #1b2a90 100%);
+  background: linear-gradient(135deg, #1e2fa1 0%, #16237a 100%);
   border-radius: var(--border-radius-lg);
-  padding: 60px 40px 0px;
+  padding: 50px 40px 0px;
   color: var(--white);
   position: relative;
   overflow: hidden;
 }
 
-.hero-card h1 {
+.hero-card h1,
+.hero-card h2 {
   color: var(--white);
-  margin-bottom: 20px;
-  font-size: 2.5rem;
+  margin-bottom: 16px;
 }
-.hero-card p {
-  color: rgba(255, 255, 255, 0.9);
-  font-size: 1.1rem;
-  margin-bottom: 30px;
+
+.hero-card p,
+.hero-card .text-white-50 {
+  color: rgba(255, 255, 255, 0.92) !important;
+  font-size: 1.05rem;
+  margin-bottom: 24px;
 }
 
 .btn-hero-primary {
   background: var(--white);
   color: var(--primary);
-  padding: 12px 30px;
+  padding: 12px 28px;
   border-radius: 50px;
   font-weight: 600;
   display: inline-block;
   transition: 0.3s;
 }
+
 .btn-hero-primary:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  color: var(--primary-dark);
 }
 
 .btn-hero-outline {
   border: 2px solid var(--white);
   color: var(--white);
-  padding: 12px 30px;
+  padding: 10px 28px;
   border-radius: 50px;
   font-weight: 600;
-  margin-right: 15px;
   display: inline-block;
+  transition: 0.3s;
 }
+
 .btn-hero-outline:hover {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.14);
   color: var(--white);
 }
 
@@ -134,6 +210,7 @@ a {
 .section-padding {
   padding: 60px 0;
 }
+
 .bg-light {
   background-color: var(--light-bg) !important;
 }
@@ -142,10 +219,12 @@ a {
   margin-bottom: 50px;
   text-align: center;
 }
+
 .section-title h2 {
   font-size: 2.2rem;
   margin-bottom: 15px;
 }
+
 .section-title p {
   max-width: 600px;
   margin: 0 auto;
@@ -175,7 +254,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: white;
+  color: var(--white);
   font-size: 24px;
   margin-bottom: 20px;
 }
@@ -188,16 +267,22 @@ a {
   background: var(--white);
   transition: 0.3s;
 }
+
 .pricing-card:hover {
   border-color: var(--primary);
   box-shadow: var(--shadow-soft);
 }
+
+.pricing-card h2,
 .pricing-card h3 {
   font-size: 1.5rem;
   margin-bottom: 15px;
 }
+
 .pricing-btn {
+  display: block;
   width: 100%;
+  text-align: center;
   padding: 12px;
   border-radius: 10px;
   background: var(--primary);
@@ -205,13 +290,21 @@ a {
   border: none;
   font-weight: 600;
   margin: 20px 0;
+  transition: background-color 0.2s ease;
 }
+
+.pricing-btn:hover {
+  background: var(--primary-dark);
+  color: var(--white);
+}
+
 .pricing-list li {
   margin-bottom: 12px;
   display: flex;
   align-items: center;
   color: var(--text-body);
 }
+
 .pricing-list li i {
   color: var(--primary);
   margin-right: 10px;
@@ -220,13 +313,15 @@ a {
 /* === Portfolio/Product Grid === */
 .portfolio-filters button {
   background: transparent;
-  border: 1px solid #e2e8f0;
+  border: 1px solid #cbd5e1;
   padding: 8px 20px;
   border-radius: 50px;
   margin: 0 5px 10px;
   color: var(--text-body);
+  font-weight: 500;
   transition: 0.3s;
 }
+
 .portfolio-filters button.active,
 .portfolio-filters button:hover {
   background: var(--white);
@@ -234,12 +329,19 @@ a {
   color: var(--primary);
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
 }
+
+.portfolio-item {
+  display: block;
+}
+
 .portfolio-item img {
   border-radius: var(--border-radius-md);
   width: 100%;
+  height: auto;
   margin-bottom: 20px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
 }
+
 .portfolio-tag {
   color: var(--primary);
   font-weight: 600;
@@ -251,19 +353,26 @@ a {
 /* === Contact Page === */
 .contact-hero {
   background: #1e2fa1;
-  color: white;
+  color: var(--white);
   padding: 60px 0;
-  border-radius: 0 0 var(--border-radius-lg) var(--border-radius-lg);
+  border-radius: var(--border-radius-lg);
   margin-bottom: 50px;
 }
+
 .social-card {
   background: var(--white);
-  padding: 30px;
+  padding: 30px 20px;
   border-radius: var(--border-radius-lg);
   box-shadow: var(--shadow-soft);
   text-align: center;
   height: 100%;
+  border: 1px solid #edf2f7;
 }
+
+.social-card p {
+  overflow-wrap: anywhere;
+}
+
 .social-icon {
   width: 50px;
   height: 50px;
@@ -276,23 +385,12 @@ a {
   font-size: 24px;
   margin-bottom: 15px;
 }
+
 .map-container iframe {
   width: 100%;
   height: 400px;
   border-radius: var(--border-radius-lg);
   box-shadow: var(--shadow-soft);
-}
-.office-card {
-  background: #4ea6f5;
-  color: white;
-  padding: 40px;
-  border-radius: var(--border-radius-lg);
-}
-.office-card h3 {
-  color: white;
-}
-.office-card p {
-  color: rgba(255, 255, 255, 0.9);
 }
 
 /* === FAQ === */
@@ -303,12 +401,14 @@ a {
   overflow: hidden;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
 }
+
 .accordion-button {
   background: var(--light-bg);
   color: var(--secondary);
   font-weight: 600;
   box-shadow: none !important;
 }
+
 .accordion-button:not(.collapsed) {
   background: var(--primary-light);
   color: var(--primary);
@@ -321,6 +421,7 @@ a {
   background: var(--white);
   border-top: 1px solid #edf2f7;
 }
+
 .footer-logo {
   font-weight: 800;
   font-size: 24px;
@@ -329,30 +430,45 @@ a {
   align-items: center;
   gap: 10px;
 }
+
+.footer-links h2,
 .footer-links h5 {
   margin-bottom: 20px;
   font-size: 1.1rem;
 }
+
 .footer-links ul li {
   margin-bottom: 10px;
 }
+
 .footer-links ul li a {
   color: var(--text-body);
   transition: 0.3s;
 }
+
 .footer-links ul li a:hover {
   color: var(--primary);
 }
 
-/* --- Tambahan untuk Hero Section 100vh --- */
+.footer-bottom {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 14px 0;
+}
 
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+/* --- Hero Section --- */
 .full-height-hero {
-  /* Mengatur tinggi minimal section agar memenuhi layar */
-  min-height: 100vh;
-
-  /* Menambahkan sedikit ruang di bawah agar tidak terlalu mepet jika di layar pendek */
-  padding-bottom: 50px;
-
-  /* Memastikan box-sizing benar agar padding tidak menambah total tinggi 100vh */
+  min-height: calc(100vh - 80px);
+  padding-bottom: 40px;
   box-sizing: border-box;
+}
+
+@media (max-width: 991.98px) {
+  .hero-card {
+    padding: 36px 24px 0;
+  }
 }

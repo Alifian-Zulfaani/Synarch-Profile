@@ -10,10 +10,10 @@ Author: lineicons.com
   src: url("../fonts/LineIcons.eot") format("embedded-opentype"),
     url("../fonts/LineIcons.woff2") format("woff2"),
     url("../fonts/LineIcons.woff") format("woff"),
-    url("../fonts/LineIcons.ttf") format("truetype"),
-    url("../fonts/LineIcons.svg") format("svg");
+    url("../fonts/LineIcons.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
+  font-display: swap;
 }
 /*------------------------
 	base class definition

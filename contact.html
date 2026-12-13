@@ -2,13 +2,11 @@
 <html lang="id">
   <head>
     <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1e2fa1" />
 
     <title>
-      Hubungi Kami - Konsultan IT & Software House Bandung | PT Synarch
+      Hubungi Kami - Konsultan IT &amp; Software House Bandung | PT Synarch
     </title>
     <meta
       name="description"
@@ -22,7 +20,10 @@
     <meta name="publisher" content="PT Synarch Sistem Teknologi" />
     <meta name="robots" content="index, follow" />
 
-    <link rel="canonical" href="https://www.synarchsistem.com/contact.html" />
+    <link
+      rel="canonical"
+      href="https://alifian-zulfaani.github.io/Synarch-Profile/contact.html"
+    />
 
     <meta property="og:type" content="website" />
     <meta
@@ -35,20 +36,49 @@
     />
     <meta
       property="og:url"
-      content="https://www.synarchsistem.com/contact.html"
+      content="https://alifian-zulfaani.github.io/Synarch-Profile/contact.html"
     />
     <meta property="og:site_name" content="PT Synarch Sistem Teknologi" />
-    <meta property="og:image" content="assets/images/white-logo.png" />
+    <meta
+      property="og:image"
+      content="https://alifian-zulfaani.github.io/Synarch-Profile/assets/images/logo.png"
+    />
     <meta property="og:locale" content="id_ID" />
 
     <link
-      rel="shortcut icon"
-      href="assets/images/favicon.ico"
-      type="image/ico"
+      rel="icon"
+      type="image/png"
+      sizes="48x48"
+      href="assets/images/favicon.png"
     />
+    <link rel="shortcut icon" href="assets/images/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/images/apple-touch-icon.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    />
+
     <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
     <link rel="stylesheet" href="assets/css/lineicons.css" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="preload"
+      href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+        rel="stylesheet"
+      />
+    </noscript>
     <link rel="stylesheet" href="style.css" />
 
     <script type="application/ld+json">
@@ -56,8 +86,8 @@
         "@context": "https://schema.org",
         "@type": "ProfessionalService",
         "name": "PT Synarch Sistem Teknologi",
-        "image": "https://www.synarchsistem.com/assets/images/white-logo.png",
-        "url": "https://www.synarchsistem.com",
+        "image": "https://alifian-zulfaani.github.io/Synarch-Profile/assets/images/logo.png",
+        "url": "https://alifian-zulfaani.github.io/Synarch-Profile/",
         "telephone": "+62 899 9462 641",
         "email": "synarchsystemteknologi@gmail.com",
         "priceRange": "$$",
@@ -66,13 +96,13 @@
           "streetAddress": "Jl. Peta Nomor 62",
           "addressLocality": "Bandung",
           "addressRegion": "Jawa Barat",
-          "postalCode": "40235",
+          "postalCode": "40234",
           "addressCountry": "ID"
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": "-6.930441",
-          "longitude": "107.599292"
+          "latitude": "-6.937206",
+          "longitude": "107.597034"
         },
         "openingHoursSpecification": {
           "@type": "OpeningHoursSpecification",
@@ -89,19 +119,23 @@
   </head>
 
   <body>
-    <nav class="navbar navbar-expand-lg navbar-area">
+    <nav class="navbar navbar-expand-lg navbar-area" aria-label="Navigasi utama">
       <div class="container" style="max-width: 1140px">
         <a
           class="navbar-brand"
           href="index.html"
-          title="Logo PT Synarch Sistem Teknologi"
+          title="Beranda PT Synarch Sistem Teknologi"
         >
-          <img
-            src="assets/images/white-logo.png"
-            title="Logo PT Synarch Sistem Teknologi"
-            alt="Logo PT Synarch Sistem Teknologi"
-            style="height: 35px"
-          />
+          <picture>
+            <source srcset="assets/images/white-logo.webp" type="image/webp" />
+            <img
+              src="assets/images/white-logo.png"
+              alt="Logo PT Synarch Sistem Teknologi"
+              width="135"
+              height="35"
+              class="brand-logo-nav"
+            />
+          </picture>
         </a>
 
         <button
@@ -109,49 +143,57 @@
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Buka menu navigasi"
         >
-          <span class="toggler-icon"><i class="lni lni-menu"></i></span>
+          <span class="toggler-icon"><i class="lni lni-menu" aria-hidden="true"></i></span>
         </button>
 
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav mx-auto align-items-center">
             <li class="nav-item">
-              <a class="nav-link" href="index.html" title="Beranda">Beranda</a>
+              <a class="nav-link" href="index.html">Beranda</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="products.html" title="Produk">Produk</a>
+              <a class="nav-link" href="products.html">Produk</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="pricing.html" title="Harga">Harga</a>
+              <a class="nav-link" href="pricing.html">Harga</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" href="contact.html" title="Kontak"
+              <a class="nav-link active" aria-current="page" href="contact.html"
                 >Kontak</a
               >
+            </li>
+            <li class="nav-item d-lg-none mt-2 mb-2">
+              <a
+                href="https://wa.me/628999462641?text=Halo%20kak%2C%20saya%20tertarik%20dan%20ingin%20bertanya-tanya%20mengenai%20jasa%20IT%20di%20PT%20Synarch%20Sistem%20Teknologi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-nav-cta d-inline-block"
+              >
+                Hubungi Kami <i class="lni lni-phone" aria-hidden="true"></i>
+              </a>
             </li>
           </ul>
         </div>
 
         <a
           href="https://wa.me/628999462641?text=Halo%20kak%2C%20saya%20tertarik%20dan%20ingin%20bertanya-tanya%20mengenai%20jasa%20IT%20di%20PT%20Synarch%20Sistem%20Teknologi"
-          title="Hubungi Kami"
           target="_blank"
+          rel="noopener noreferrer"
           class="btn-nav-cta d-none d-lg-inline-block"
         >
-          Hubungi Kami <i class="lni lni-phone"></i>
+          Hubungi Kami <i class="lni lni-phone" aria-hidden="true"></i>
         </a>
       </div>
     </nav>
 
-    <div class="container-sm" style="max-width: 1140px">
-      <div
-        class="container text-center"
-        data-aos="fade-down-right"
-        data-aos-duration="1000"
-        style="padding: 20px 0px"
-      >
+    <main class="container-sm" style="max-width: 1140px">
+      <div class="container text-center" style="padding: 20px 0px">
         <h1 class="display-6 fw-bold" style="font-size: 42px">
-          Hubungi Kami & Mulai Kolaborasi
+          Hubungi Kami &amp; Mulai Kolaborasi
         </h1>
         <p class="text-muted" style="font-size: 15px">
           Tim kami siap membantu menjawab pertanyaan dan mendiskusikan kebutuhan
@@ -159,24 +201,21 @@
         </p>
       </div>
 
-      <section
-        class="section-padding"
-        data-aos="fade-up"
-        data-aos-duration="1000"
-      >
+      <section class="section-padding">
         <div class="container">
           <div class="row">
             <div class="col-lg-3 col-md-6 mb-4">
               <div class="social-card">
                 <div class="social-icon">
-                  <i class="lni lni-instagram-original"></i>
+                  <i class="lni lni-instagram-original" aria-hidden="true"></i>
                 </div>
-                <h5>Instagram</h5>
-                <p class="small text-muted">@synarchsystemteknologi</p>
+                <h2 class="h5">Instagram</h2>
+                <p class="small text-muted">@synarchsistem</p>
                 <a
                   href="https://www.instagram.com/synarchsistem/"
                   target="_blank"
-                  title="Instagram"
+                  rel="noopener noreferrer"
+                  aria-label="Kunjungi Instagram PT Synarch Sistem Teknologi"
                   class="btn btn-outline-primary btn-sm rounded-pill mt-2"
                   >Kunjungi ↗</a
                 >
@@ -185,14 +224,15 @@
             <div class="col-lg-3 col-md-6 mb-4">
               <div class="social-card">
                 <div class="social-icon">
-                  <i class="lni lni-linkedin-original"></i>
+                  <i class="lni lni-linkedin-original" aria-hidden="true"></i>
                 </div>
-                <h5>LinkedIn</h5>
+                <h2 class="h5">LinkedIn</h2>
                 <p class="small text-muted">PT Synarch Sistem Teknologi</p>
                 <a
                   href="https://www.linkedin.com/company/synarchsistem/"
                   target="_blank"
-                  title="Linkedin"
+                  rel="noopener noreferrer"
+                  aria-label="Kunjungi LinkedIn PT Synarch Sistem Teknologi"
                   class="btn btn-outline-primary btn-sm rounded-pill mt-2"
                   >Kunjungi ↗</a
                 >
@@ -200,13 +240,14 @@
             </div>
             <div class="col-lg-3 col-md-6 mb-4">
               <div class="social-card">
-                <div class="social-icon"><i class="lni lni-whatsapp"></i></div>
-                <h5>Whatsapp</h5>
+                <div class="social-icon"><i class="lni lni-whatsapp" aria-hidden="true"></i></div>
+                <h2 class="h5">WhatsApp</h2>
                 <p class="small text-muted">+62 899 9462 641</p>
                 <a
                   href="https://wa.me/628999462641?text=Halo%20kak%2C%20saya%20tertarik%20dan%20ingin%20bertanya-tanya%20mengenai%20jasa%20IT%20di%20PT%20Synarch%20Sistem%20Teknologi"
                   target="_blank"
-                  title="Whatsapp"
+                  rel="noopener noreferrer"
+                  aria-label="Hubungi WhatsApp PT Synarch Sistem Teknologi"
                   class="btn btn-outline-primary btn-sm rounded-pill mt-2"
                   >Kunjungi ↗</a
                 >
@@ -214,15 +255,14 @@
             </div>
             <div class="col-lg-3 col-md-6 mb-4">
               <div class="social-card">
-                <div class="social-icon"><i class="lni lni-envelope"></i></div>
-                <h5>E-mail</h5>
-                <p class="small text-muted">synarchsystemteknologi@gmail</p>
+                <div class="social-icon"><i class="lni lni-envelope" aria-hidden="true"></i></div>
+                <h2 class="h5">E-mail</h2>
+                <p class="small text-muted">synarchsystemteknologi@gmail.com</p>
                 <a
-                  href="mailto: synarchsystemteknologi@gmail"
-                  target="_blank"
-                  title="E-mail"
+                  href="mailto:synarchsystemteknologi@gmail.com"
+                  aria-label="Kirim email ke PT Synarch Sistem Teknologi"
                   class="btn btn-outline-primary btn-sm rounded-pill mt-2"
-                  >Kunjungi ↗</a
+                  >Kirim Email ↗</a
                 >
               </div>
             </div>
@@ -232,8 +272,8 @@
 
       <section
         class="contact-hero"
-        data-aos="fade-right"
-        data-aos-duration="1000"
+        data-aos="fade-up"
+        data-aos-duration="700"
       >
         <div class="container">
           <div class="row align-items-center">
@@ -241,7 +281,7 @@
               <div class="p-4">
                 <div class="mb-4">
                   <span class="icon-box bg-white mb-3" style="color: #1e2fa1"
-                    ><i class="lni lni-map-marker"></i
+                    ><i class="lni lni-map-marker" aria-hidden="true"></i
                   ></span>
                   <h2 class="text-white">Kantor Kami</h2>
                   <p class="text-white mt-3">
@@ -256,9 +296,9 @@
                   <a
                     href="https://maps.app.goo.gl/vyL8duudUuDrk59h8"
                     target="_blank"
-                    title="Maps"
+                    rel="noopener noreferrer"
                     class="btn-hero-primary rounded-pill px-4 mt-3 fw-bold"
-                    >Kunjungi ↗</a
+                    >Buka di Maps ↗</a
                   >
                 </div>
               </div>
@@ -266,6 +306,7 @@
             <div class="col-lg-7">
               <div class="map-container p-3 rounded-4">
                 <iframe
+                  title="Peta Lokasi Kantor PT Synarch Sistem Teknologi di Jl. Peta No.62, Bandung"
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.6093391132!2d107.59703377388776!3d-6.9372058679057025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e89843bf8d39%3A0xa48731577267a679!2sJl.%20Peta%20No.62%2C%20Pelindung%20Hewan%2C%20Kec.%20Astanaanyar%2C%20Kota%20Bandung%2C%20Jawa%20Barat%2040234!5e0!3m2!1sen!2sid!4v1768555203882!5m2!1sen!2sid"
                   width="600"
                   height="450"
@@ -279,19 +320,25 @@
           </div>
         </div>
       </section>
-    </div>
+    </main>
 
     <footer class="footer-area">
-      <div class="container" style="max-width: 1140px; margin-bottom: 100px">
+      <div class="container pb-5" style="max-width: 1140px">
         <div class="row text-muted">
           <div class="col-lg-4 mb-4">
             <div class="footer-logo mb-3">
-              <img
-                src="/assets/images/white-logo.png"
-                alt="Logo PT Synarch Sistem Teknologi"
-                title="Logo PT Synarch Sistem Teknologi"
-                style="height: 50px"
-              />
+              <picture>
+                <source srcset="assets/images/white-logo.webp" type="image/webp" />
+                <img
+                  src="assets/images/white-logo.png"
+                  alt="Logo PT Synarch Sistem Teknologi"
+                  width="193"
+                  height="50"
+                  loading="lazy"
+                  decoding="async"
+                  class="brand-logo-footer"
+                />
+              </picture>
             </div>
             <p class="small">
               Menggabungkan kreativitas dan logika untuk menciptakan solusi
@@ -301,29 +348,35 @@
             <div class="mt-3 fs-5">
               <a
                 href="https://www.instagram.com/synarchsistem/"
+                aria-label="Instagram PT Synarch Sistem Teknologi"
                 title="Instagram"
                 target="_blank"
-                class="text-primary me-2"
-                ><i class="lni lni-instagram-original"></i
+                rel="noopener noreferrer"
+                class="text-primary me-3"
+                ><i class="lni lni-instagram-original" aria-hidden="true"></i
               ></a>
               <a
                 href="https://www.linkedin.com/company/synarchsistem/"
-                title="Linkedin"
+                aria-label="LinkedIn PT Synarch Sistem Teknologi"
+                title="LinkedIn"
                 target="_blank"
-                class="text-primary me-2"
-                ><i class="lni lni-linkedin-original"></i
+                rel="noopener noreferrer"
+                class="text-primary me-3"
+                ><i class="lni lni-linkedin-original" aria-hidden="true"></i
               ></a>
               <a
                 href="https://wa.me/628999462641?text=Halo%20kak%2C%20saya%20tertarik%20dan%20ingin%20bertanya-tanya%20mengenai%20jasa%20IT%20di%20PT%20Synarch%20Sistem%20Teknologi"
-                title="Whatsapp"
+                aria-label="WhatsApp PT Synarch Sistem Teknologi"
+                title="WhatsApp"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="text-primary"
-                ><i class="lni lni-whatsapp"></i
+                ><i class="lni lni-whatsapp" aria-hidden="true"></i
               ></a>
             </div>
           </div>
           <div class="col-lg-2 col-6 footer-links">
-            <h5>Solution</h5>
+            <h2 class="h5">Solution</h2>
             <ul class="list-unstyled">
               <li class="small">Web Development</li>
               <li class="small">Mobile Development</li>
@@ -331,46 +384,35 @@
             </ul>
           </div>
           <div class="col-lg-3 col-6 footer-links">
-            <h5>Head Office</h5>
+            <h2 class="h5">Head Office</h2>
             <p class="small">Jl. Peta Nomor 62, Bandung, Indonesia</p>
           </div>
           <div class="col-lg-3 footer-links">
-            <h5>Contact Us</h5>
+            <h2 class="h5">Contact Us</h2>
             <p class="small">
-              synarchsystemteknologi@gmail.com<br />+62 899 9462 641
+              <a href="mailto:synarchsystemteknologi@gmail.com">synarchsystemteknologi@gmail.com</a><br />
+              <a href="tel:+628999462641">+62 899 9462 641</a>
             </p>
           </div>
         </div>
       </div>
-      <div
-        class="row mt-4 pt-2 pb-1 border-top"
-        style="background-color: #1e2fa1"
-      >
+      <div class="footer-bottom">
         <div class="container" style="max-width: 1140px">
-          <div class="row justify-content-between">
-            <div
-              class="col-md-6 text-center text-md-start small text-light mb-2 mb-md-0"
-            >
+          <div class="row justify-content-between align-items-center">
+            <div class="col-md-6 text-center text-md-start small text-light mb-2 mb-md-0">
               © 2026 PT Synarch Sistem Teknologi. All Rights Reserved.
             </div>
             <div class="col-md-6 text-center text-md-end small">
-              <a
-                href="privacy.html"
-                title="Kebijakan Privasi"
-                class="text-light me-3"
-                >Kebijakan Privasi</a
-              >
-              <a href="terms.html" title="Syarat & Ketentuan" class="text-light"
-                >Syarat & Ketentuan</a
-              >
+              <a href="privacy.html" class="text-light me-3">Kebijakan Privasi</a>
+              <a href="terms.html" class="text-light">Syarat &amp; Ketentuan</a>
             </div>
           </div>
         </div>
       </div>
     </footer>
 
-    <script src="assets/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="script.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js" defer></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+    <script src="script.js" defer></script>
   </body>
 </html>

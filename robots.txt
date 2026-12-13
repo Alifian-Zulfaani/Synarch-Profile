@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemap Location
-Sitemap: https://synarchdigital.com/sitemap.xml
+Sitemap: https://alifian-zulfaani.github.io/Synarch-Profile/sitemap.xml
